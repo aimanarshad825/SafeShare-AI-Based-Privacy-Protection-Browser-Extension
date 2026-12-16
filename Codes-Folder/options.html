@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>SafeShare Settings</title><link rel="stylesheet" href="style.css"></head>
+<body class="settingspage"><h1>SafeShare settings</h1><p>All settings and counters stay in your browser. Original text is never saved.</p>
+<fieldset><legend>PII detection</legend>
+<label><input id="email" type="checkbox"> Email addresses</label>
+<label><input id="cnic" type="checkbox"> Pakistani CNIC numbers</label>
+<label><input id="phone" type="checkbox"> Pakistani mobile numbers</label>
+<label><input id="card" type="checkbox"> Payment-card numbers</label>
+<label><input id="name" type="checkbox"> Names in phrases such as “My name is …”</label>
+</fieldset><fieldset><legend>Policy</legend><label><input id="blockHighRisk" type="checkbox"> Block copying if original input contains CNIC or payment-card number</label></fieldset>
+<button class="primary" id="save">Save settings</button><p id="status"></p>
+<fieldset><legend>Local audit summary</legend><p id="audit"></p><button id="reset">Reset counters</button></fieldset>
+<p>Note: SafeShare is user-invoked, does not intercept AI websites, and may miss PII. Always review protected text.</p>
+<script src="detector.js"></script><script src="options.js"></script></body></html>

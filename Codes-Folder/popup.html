@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SafeShare</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div><h1>🛡 SafeShare</h1><small>Local-first privacy protection</small></div><button id="settings" class="settings" title="Settings">⚙</button></header>
+<div class="notice">● On-device processing · No cloud API</div><main>
+<label for="original">1. Enter text or import a document</label><textarea id="original" placeholder="My name is Farwah Khan. Email farwah@example.com. CNIC 12345-1234567-1."></textarea>
+<div class="fileline"><label for="file" class="filebtn">＋ Import TXT / DOCX</label><input id="file" type="file" accept=".txt,.docx" hidden><span id="filename"></span></div>
+<button id="scan" class="primary">Scan &amp; protect</button>
+<section id="result" hidden><label for="protected">2. Review protected text <span id="total"></span></label><div id="tags"></div><textarea id="protected"></textarea>
+<small>Review and edit before copying. Detection is not perfect.</small><button id="copy" class="primary alt">Copy protected text</button></section>
+<div id="status" role="status"></div><button id="clear" class="clear">Clear session</button>
+</main><footer>User-invoked only. No automatic interception of AI websites.</footer>
+<script src="ner.js"></script><script src="ner_model.js"></script><script src="detector.js"></script><script src="docx.js"></script><script src="popup.js"></script></body></html>
