@@ -1,0 +1,13 @@
+{
+  "raw_english": 50000,
+  "raw_pakistan": 5000,
+  "clean_english_train": 40000,
+  "clean_english_validation": 5000,
+  "clean_english_test": 5000,
+  "pakistan_train": 3600,
+  "pakistan_validation": 450,
+  "pakistan_test": 450,
+  "legacy_cnic_benchmark": 500,
+  "excluded_english": {},
+  "note": "Structural span checks only; annotation correctness requires manual audit. Synthetic templates are not independent real-world data."
+}
