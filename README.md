@@ -1,3 +1,10 @@
+## Group Members
+---Group No. 6---
+Farwah Tasleem (R013)
+Khadija Imam (R022)
+Aiman Arshad (R006)
+Bismah Raees (R021)
+
 # SafeShare v2.0
 
 SafeShare is a local-first Chrome/Edge Manifest V3 browser extension developed for an Information Security semester project. It helps users detect and redact selected personally identifiable information (PII) before sharing text with AI chatbots. It is user-invoked, not an automatic website interceptor.
