@@ -1,0 +1,1 @@
+# SafeShare-AI-Based-Privacy-Protection-Browser-Extension
