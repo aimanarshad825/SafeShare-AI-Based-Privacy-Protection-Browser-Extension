@@ -83,7 +83,7 @@ Baseline evaluation requires results/detector_v1_baseline.js. Use Tee-Object to 
 
 ## Download Project Files
 
-The complete project dataset and supporting files are available here:
+The larger .venv/Lib file uploaded here:
 
 [Download Project Files from Google Drive](https://drive.google.com/file/d/1tbfgg9T79A7ih41jO68VMbMQBb26zZS5/view?usp=sharing)
 
