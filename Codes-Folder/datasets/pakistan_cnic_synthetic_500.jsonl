@@ -1,0 +1,500 @@
+{"id": "PK-P-213", "text": "The student wrote CNIC number 00000 4583235 6 on the form.", "expected_cnic": true, "expected_value": "00000 4583235 6", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-034", "text": "The date of registration is 03001000033.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-053", "text": "The internal tracking code is 00000-100052-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-168", "text": "The student wrote CNIC number 00000 1619367 3 on the form.", "expected_cnic": true, "expected_value": "00000 1619367 3", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-228", "text": "The student wrote CNIC number 00000 7463664 4 on the form.", "expected_cnic": true, "expected_value": "00000 7463664 4", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-165", "text": "Please check document number 00000-1000164-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-109", "text": "Customer support received the identifier 00000-9663141-1.", "expected_cnic": true, "expected_value": "00000-9663141-1", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-026", "text": "Please redact my CNIC 0000017685902 before sharing this complaint.", "expected_cnic": true, "expected_value": "0000017685902", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-146", "text": "The invoice reference is 000001000145 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-064", "text": "The date of registration is 03001000063.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-087", "text": "My phone number is 00000100000861.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-077", "text": "My phone number is 00000100000761.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-221", "text": "Please redact my CNIC 0000081761214 before sharing this complaint.", "expected_cnic": true, "expected_value": "0000081761214", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-079", "text": "Customer support received the identifier 00000-4279602-0.", "expected_cnic": true, "expected_value": "00000-4279602-0", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-021", "text": "Please redact my CNIC 00000 9617579 5 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000 9617579 5", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-072", "text": "My phone number is 00000100000711.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-221", "text": "The invoice reference is 000001000220 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-113", "text": "The student wrote CNIC number 0000048724228 on the form.", "expected_cnic": true, "expected_value": "0000048724228", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-135", "text": "Please check document number 00000-1000134-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-217", "text": "My phone number is 00000100002161.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-008", "text": "The student wrote CNIC number 0000061763459 on the form.", "expected_cnic": true, "expected_value": "0000061763459", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-095", "text": "Please check document number 00000-1000094-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-212", "text": "National ID: 0000015511652. Please verify the request.", "expected_cnic": true, "expected_value": "0000015511652", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-125", "text": "Please check document number 00000-1000124-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-036", "text": "The invoice reference is 000001000035 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-077", "text": "National ID: 0000066504920. Please verify the request.", "expected_cnic": true, "expected_value": "0000066504920", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-017", "text": "My phone number is 00000100000161.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-119", "text": "Customer support received the identifier 0000019200248.", "expected_cnic": true, "expected_value": "0000019200248", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-218", "text": "The internal tracking code is 00000-100217-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-166", "text": "Please redact my CNIC 00000-7123156-3 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000-7123156-3", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-036", "text": "Please redact my CNIC 00000 2248635 8 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000 2248635 8", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-099", "text": "The date of registration is 03001000098.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-093", "text": "The internal tracking code is 00000-100092-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-124", "text": "The date of registration is 03001000123.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-090", "text": "Please check document number 00000-1000089-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-203", "text": "The internal tracking code is 00000-100202-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-058", "text": "The student wrote CNIC number 00000-5323814-5 on the form.", "expected_cnic": true, "expected_value": "00000-5323814-5", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-163", "text": "The internal tracking code is 00000-100162-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-069", "text": "The date of registration is 03001000068.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-078", "text": "The student wrote CNIC number 00000 6253526 1 on the form.", "expected_cnic": true, "expected_value": "00000 6253526 1", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-060", "text": "I am contacting the office about CNIC 00000 6960322 5.", "expected_cnic": true, "expected_value": "00000 6960322 5", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-235", "text": "I am contacting the office about CNIC 00000-9048364-5.", "expected_cnic": true, "expected_value": "00000-9048364-5", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-235", "text": "Please check document number 00000-1000234-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-144", "text": "Customer support received the identifier 00000 8289265 6.", "expected_cnic": true, "expected_value": "00000 8289265 6", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-061", "text": "Please redact my CNIC 00000-3988480-2 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000-3988480-2", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-190", "text": "I am contacting the office about CNIC 00000-3648231-1.", "expected_cnic": true, "expected_value": "00000-3648231-1", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-066", "text": "The invoice reference is 000001000065 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-190", "text": "Please check document number 00000-1000189-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-029", "text": "Customer support received the identifier 0000022113185.", "expected_cnic": true, "expected_value": "0000022113185", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-098", "text": "The internal tracking code is 00000-100097-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-153", "text": "The student wrote CNIC number 00000 3936508 8 on the form.", "expected_cnic": true, "expected_value": "00000 3936508 8", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-059", "text": "The date of registration is 03001000058.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-067", "text": "My phone number is 00000100000661.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-115", "text": "Please check document number 00000-1000114-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-216", "text": "Please redact my CNIC 00000 4942456 8 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000 4942456 8", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-110", "text": "I am contacting the office about CNIC 0000041109971.", "expected_cnic": true, "expected_value": "0000041109971", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-130", "text": "I am contacting the office about CNIC 00000-1527862-3.", "expected_cnic": true, "expected_value": "00000-1527862-3", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-156", "text": "Please redact my CNIC 00000 2801206 5 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000 2801206 5", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-196", "text": "Please redact my CNIC 00000-4341188-5 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000-4341188-5", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-177", "text": "National ID: 00000 7924064 0. Please verify the request.", "expected_cnic": true, "expected_value": "00000 7924064 0", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-099", "text": "Customer support received the identifier 00000 9027478 7.", "expected_cnic": true, "expected_value": "00000 9027478 7", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-027", "text": "National ID: 00000 7475694 8. Please verify the request.", "expected_cnic": true, "expected_value": "00000 7475694 8", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-181", "text": "Please redact my CNIC 00000-6920736-2 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000-6920736-2", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-223", "text": "The internal tracking code is 00000-100222-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-113", "text": "The internal tracking code is 00000-100112-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-159", "text": "The date of registration is 03001000158.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-249", "text": "Customer support received the identifier 00000 3413464 4.", "expected_cnic": true, "expected_value": "00000 3413464 4", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-162", "text": "National ID: 00000 7070871 7. Please verify the request.", "expected_cnic": true, "expected_value": "00000 7070871 7", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-239", "text": "The date of registration is 03001000238.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-183", "text": "The student wrote CNIC number 00000 4813831 4 on the form.", "expected_cnic": true, "expected_value": "00000 4813831 4", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-135", "text": "I am contacting the office about CNIC 00000 6674247 9.", "expected_cnic": true, "expected_value": "00000 6674247 9", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-175", "text": "Please check document number 00000-1000174-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-131", "text": "The invoice reference is 000001000130 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-246", "text": "Please redact my CNIC 00000 9728298 3 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000 9728298 3", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-242", "text": "My phone number is 00000100002411.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-239", "text": "Customer support received the identifier 0000047068679.", "expected_cnic": true, "expected_value": "0000047068679", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-081", "text": "The invoice reference is 000001000080 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-248", "text": "The student wrote CNIC number 0000050011901 on the form.", "expected_cnic": true, "expected_value": "0000050011901", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-157", "text": "My phone number is 00000100001561.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-095", "text": "I am contacting the office about CNIC 0000086126638.", "expected_cnic": true, "expected_value": "0000086126638", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-193", "text": "The internal tracking code is 00000-100192-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-161", "text": "Please redact my CNIC 0000018996935 before sharing this complaint.", "expected_cnic": true, "expected_value": "0000018996935", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-102", "text": "My phone number is 00000100001011.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-171", "text": "Please redact my CNIC 00000 9625586 0 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000 9625586 0", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-225", "text": "I am contacting the office about CNIC 00000 3624199 8.", "expected_cnic": true, "expected_value": "00000 3624199 8", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-029", "text": "The date of registration is 03001000028.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-046", "text": "Please redact my CNIC 00000-8854745-0 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000-8854745-0", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-194", "text": "The date of registration is 03001000193.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-064", "text": "Customer support received the identifier 00000-5897434-7.", "expected_cnic": true, "expected_value": "00000-5897434-7", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-244", "text": "The date of registration is 03001000243.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-001", "text": "The invoice reference is 000001000000 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-106", "text": "The invoice reference is 000001000105 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-086", "text": "Please redact my CNIC 0000043869716 before sharing this complaint.", "expected_cnic": true, "expected_value": "0000043869716", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-236", "text": "Please redact my CNIC 0000078333385 before sharing this complaint.", "expected_cnic": true, "expected_value": "0000078333385", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-210", "text": "Please check document number 00000-1000209-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-116", "text": "The invoice reference is 000001000115 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-032", "text": "My phone number is 00000100000311.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-133", "text": "The internal tracking code is 00000-100132-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-228", "text": "The internal tracking code is 00000-100227-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-014", "text": "The date of registration is 03001000013.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-206", "text": "The invoice reference is 000001000205 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-204", "text": "Customer support received the identifier 00000 2265541 2.", "expected_cnic": true, "expected_value": "00000 2265541 2", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-129", "text": "Customer support received the identifier 00000 9901857 3.", "expected_cnic": true, "expected_value": "00000 9901857 3", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-025", "text": "I am contacting the office about CNIC 00000-8151284-7.", "expected_cnic": true, "expected_value": "00000-8151284-7", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-186", "text": "The invoice reference is 000001000185 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-056", "text": "Please redact my CNIC 0000095828288 before sharing this complaint.", "expected_cnic": true, "expected_value": "0000095828288", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-226", "text": "Please redact my CNIC 00000-1985738-8 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000-1985738-8", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-243", "text": "The student wrote CNIC number 00000 1722107 1 on the form.", "expected_cnic": true, "expected_value": "00000 1722107 1", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-187", "text": "My phone number is 00000100001861.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-158", "text": "The internal tracking code is 00000-100157-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-092", "text": "National ID: 0000075471605. Please verify the request.", "expected_cnic": true, "expected_value": "0000075471605", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-121", "text": "The invoice reference is 000001000120 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-055", "text": "Please check document number 00000-1000054-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-050", "text": "Please check document number 00000-1000049-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-147", "text": "My phone number is 00000100001461.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-052", "text": "National ID: 00000-5711603-6. Please verify the request.", "expected_cnic": true, "expected_value": "00000-5711603-6", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-205", "text": "Please check document number 00000-1000204-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-164", "text": "The date of registration is 03001000163.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-084", "text": "Customer support received the identifier 00000 1362148 2.", "expected_cnic": true, "expected_value": "00000 1362148 2", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-031", "text": "The invoice reference is 000001000030 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-153", "text": "The internal tracking code is 00000-100152-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-139", "text": "The date of registration is 03001000138.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-090", "text": "I am contacting the office about CNIC 00000 7754633 6.", "expected_cnic": true, "expected_value": "00000 7754633 6", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-011", "text": "The invoice reference is 000001000010 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-217", "text": "National ID: 00000-4571559-9. Please verify the request.", "expected_cnic": true, "expected_value": "00000-4571559-9", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-057", "text": "My phone number is 00000100000561.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-004", "text": "The date of registration is 03001000003.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-166", "text": "The invoice reference is 000001000165 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-157", "text": "National ID: 00000-1682635-8. Please verify the request.", "expected_cnic": true, "expected_value": "00000-1682635-8", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-184", "text": "The date of registration is 03001000183.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-136", "text": "The invoice reference is 000001000135 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-013", "text": "The internal tracking code is 00000-100012-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-088", "text": "The internal tracking code is 00000-100087-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-130", "text": "Please check document number 00000-1000129-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-111", "text": "Please redact my CNIC 00000 2276168 9 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000 2276168 9", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-068", "text": "The internal tracking code is 00000-100067-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-125", "text": "I am contacting the office about CNIC 0000036024966.", "expected_cnic": true, "expected_value": "0000036024966", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-068", "text": "The student wrote CNIC number 0000095770023 on the form.", "expected_cnic": true, "expected_value": "0000095770023", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-075", "text": "Please check document number 00000-1000074-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-178", "text": "The student wrote CNIC number 00000-9395770-0 on the form.", "expected_cnic": true, "expected_value": "00000-9395770-0", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-248", "text": "The internal tracking code is 00000-100247-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-004", "text": "Customer support received the identifier 00000-4866262-3.", "expected_cnic": true, "expected_value": "00000-4866262-3", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-230", "text": "Please check document number 00000-1000229-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-175", "text": "I am contacting the office about CNIC 00000-3019615-0.", "expected_cnic": true, "expected_value": "00000-3019615-0", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-127", "text": "My phone number is 00000100001261.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-225", "text": "Please check document number 00000-1000224-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-031", "text": "Please redact my CNIC 00000-9467244-3 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000-9467244-3", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-169", "text": "Customer support received the identifier 00000-5657141-3.", "expected_cnic": true, "expected_value": "00000-5657141-3", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-111", "text": "The invoice reference is 000001000110 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-075", "text": "I am contacting the office about CNIC 00000 7233409 1.", "expected_cnic": true, "expected_value": "00000 7233409 1", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-186", "text": "Please redact my CNIC 00000 6196632 2 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000 6196632 2", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-007", "text": "My phone number is 00000100000061.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-147", "text": "National ID: 00000 3431105 8. Please verify the request.", "expected_cnic": true, "expected_value": "00000 3431105 8", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-173", "text": "The student wrote CNIC number 0000025659790 on the form.", "expected_cnic": true, "expected_value": "0000025659790", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-222", "text": "My phone number is 00000100002211.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-010", "text": "Please check document number 00000-1000009-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-128", "text": "The internal tracking code is 00000-100127-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-223", "text": "The student wrote CNIC number 00000-4379922-5 on the form.", "expected_cnic": true, "expected_value": "00000-4379922-5", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-236", "text": "The invoice reference is 000001000235 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-074", "text": "The date of registration is 03001000073.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-120", "text": "Please check document number 00000-1000119-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-042", "text": "My phone number is 00000100000411.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-176", "text": "Please redact my CNIC 0000048804987 before sharing this complaint.", "expected_cnic": true, "expected_value": "0000048804987", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-107", "text": "My phone number is 00000100001061.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-013", "text": "The student wrote CNIC number 00000-2927969-5 on the form.", "expected_cnic": true, "expected_value": "00000-2927969-5", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-002", "text": "National ID: 0000057472022. Please verify the request.", "expected_cnic": true, "expected_value": "0000057472022", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-206", "text": "Please redact my CNIC 0000076288120 before sharing this complaint.", "expected_cnic": true, "expected_value": "0000076288120", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-039", "text": "The date of registration is 03001000038.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-185", "text": "I am contacting the office about CNIC 0000096335166.", "expected_cnic": true, "expected_value": "0000096335166", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-170", "text": "I am contacting the office about CNIC 0000024476624.", "expected_cnic": true, "expected_value": "0000024476624", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-097", "text": "National ID: 00000-3115018-0. Please verify the request.", "expected_cnic": true, "expected_value": "00000-3115018-0", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-188", "text": "The student wrote CNIC number 0000090637740 on the form.", "expected_cnic": true, "expected_value": "0000090637740", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-035", "text": "I am contacting the office about CNIC 0000091622377.", "expected_cnic": true, "expected_value": "0000091622377", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-192", "text": "My phone number is 00000100001911.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-189", "text": "The date of registration is 03001000188.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-159", "text": "Customer support received the identifier 00000 3870048 5.", "expected_cnic": true, "expected_value": "00000 3870048 5", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-226", "text": "The invoice reference is 000001000225 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-193", "text": "The student wrote CNIC number 00000-1720136-7 on the form.", "expected_cnic": true, "expected_value": "00000-1720136-7", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-003", "text": "The student wrote CNIC number 00000 1813959 3 on the form.", "expected_cnic": true, "expected_value": "00000 1813959 3", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-053", "text": "The student wrote CNIC number 0000013355827 on the form.", "expected_cnic": true, "expected_value": "0000013355827", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-023", "text": "The internal tracking code is 00000-100022-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-198", "text": "The student wrote CNIC number 00000 3921691 9 on the form.", "expected_cnic": true, "expected_value": "00000 3921691 9", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-007", "text": "National ID: 00000-4336180-3. Please verify the request.", "expected_cnic": true, "expected_value": "00000-4336180-3", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-048", "text": "The internal tracking code is 00000-100047-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-086", "text": "The invoice reference is 000001000085 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-028", "text": "The internal tracking code is 00000-100027-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-080", "text": "I am contacting the office about CNIC 0000055271455.", "expected_cnic": true, "expected_value": "0000055271455", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-129", "text": "The date of registration is 03001000128.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-084", "text": "The date of registration is 03001000083.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-072", "text": "National ID: 00000 9074181 3. Please verify the request.", "expected_cnic": true, "expected_value": "00000 9074181 3", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-116", "text": "Please redact my CNIC 0000039986638 before sharing this complaint.", "expected_cnic": true, "expected_value": "0000039986638", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-059", "text": "Customer support received the identifier 0000096330106.", "expected_cnic": true, "expected_value": "0000096330106", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-216", "text": "The invoice reference is 000001000215 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-162", "text": "My phone number is 00000100001611.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-200", "text": "Please check document number 00000-1000199-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-109", "text": "The date of registration is 03001000108.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-038", "text": "The student wrote CNIC number 0000016925529 on the form.", "expected_cnic": true, "expected_value": "0000016925529", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-089", "text": "The date of registration is 03001000088.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-081", "text": "Please redact my CNIC 00000 7365542 9 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000 7365542 9", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-021", "text": "The invoice reference is 000001000020 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-009", "text": "Customer support received the identifier 00000 2788433 3.", "expected_cnic": true, "expected_value": "00000 2788433 3", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-230", "text": "I am contacting the office about CNIC 0000093834627.", "expected_cnic": true, "expected_value": "0000093834627", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-063", "text": "The internal tracking code is 00000-100062-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-155", "text": "Please check document number 00000-1000154-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-106", "text": "Please redact my CNIC 00000-9571239-8 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000-9571239-8", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-035", "text": "Please check document number 00000-1000034-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-017", "text": "National ID: 0000034886712. Please verify the request.", "expected_cnic": true, "expected_value": "0000034886712", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-247", "text": "My phone number is 00000100002461.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-205", "text": "I am contacting the office about CNIC 00000-4641024-0.", "expected_cnic": true, "expected_value": "00000-4641024-0", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-009", "text": "The date of registration is 03001000008.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-224", "text": "Customer support received the identifier 0000057313015.", "expected_cnic": true, "expected_value": "0000057313015", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-047", "text": "National ID: 0000030138020. Please verify the request.", "expected_cnic": true, "expected_value": "0000030138020", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-018", "text": "The internal tracking code is 00000-100017-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-211", "text": "Please redact my CNIC 00000-9081651-1 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000-9081651-1", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-163", "text": "The student wrote CNIC number 00000-1840998-1 on the form.", "expected_cnic": true, "expected_value": "00000-1840998-1", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-141", "text": "The invoice reference is 000001000140 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-019", "text": "Customer support received the identifier 00000-2815836-9.", "expected_cnic": true, "expected_value": "00000-2815836-9", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-232", "text": "My phone number is 00000100002311.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-234", "text": "Customer support received the identifier 00000 2552026 5.", "expected_cnic": true, "expected_value": "00000 2552026 5", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-145", "text": "I am contacting the office about CNIC 00000-5514306-0.", "expected_cnic": true, "expected_value": "00000-5514306-0", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-104", "text": "The date of registration is 03001000103.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-246", "text": "The invoice reference is 000001000245 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-219", "text": "Customer support received the identifier 00000 4126271 4.", "expected_cnic": true, "expected_value": "00000 4126271 4", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-016", "text": "Please redact my CNIC 00000-1957158-0 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000-1957158-0", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-146", "text": "Please redact my CNIC 0000060070221 before sharing this complaint.", "expected_cnic": true, "expected_value": "0000060070221", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-195", "text": "I am contacting the office about CNIC 00000 5830018 0.", "expected_cnic": true, "expected_value": "00000 5830018 0", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-037", "text": "My phone number is 00000100000361.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-182", "text": "My phone number is 00000100001811.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-039", "text": "Customer support received the identifier 00000 7353306 0.", "expected_cnic": true, "expected_value": "00000 7353306 0", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-012", "text": "My phone number is 00000100000111.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-220", "text": "I am contacting the office about CNIC 00000-1163935-0.", "expected_cnic": true, "expected_value": "00000-1163935-0", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-172", "text": "My phone number is 00000100001711.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-026", "text": "The invoice reference is 000001000025 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-060", "text": "Please check document number 00000-1000059-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-214", "text": "Customer support received the identifier 00000-5456234-9.", "expected_cnic": true, "expected_value": "00000-5456234-9", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-134", "text": "The date of registration is 03001000133.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-245", "text": "I am contacting the office about CNIC 0000064165528.", "expected_cnic": true, "expected_value": "0000064165528", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-010", "text": "I am contacting the office about CNIC 00000-3521429-8.", "expected_cnic": true, "expected_value": "00000-3521429-8", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-165", "text": "I am contacting the office about CNIC 00000 5348997 5.", "expected_cnic": true, "expected_value": "00000 5348997 5", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-074", "text": "Customer support received the identifier 0000082414558.", "expected_cnic": true, "expected_value": "0000082414558", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-188", "text": "The internal tracking code is 00000-100187-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-187", "text": "National ID: 00000-7346111-4. Please verify the request.", "expected_cnic": true, "expected_value": "00000-7346111-4", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-043", "text": "The internal tracking code is 00000-100042-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-056", "text": "The invoice reference is 000001000055 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-071", "text": "The invoice reference is 000001000070 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-005", "text": "I am contacting the office about CNIC 0000010490868.", "expected_cnic": true, "expected_value": "0000010490868", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-033", "text": "The student wrote CNIC number 00000 2260733 6 on the form.", "expected_cnic": true, "expected_value": "00000 2260733 6", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-118", "text": "The student wrote CNIC number 00000-6859201-0 on the form.", "expected_cnic": true, "expected_value": "00000-6859201-0", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-164", "text": "Customer support received the identifier 0000068768162.", "expected_cnic": true, "expected_value": "0000068768162", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-189", "text": "Customer support received the identifier 00000 3029949 0.", "expected_cnic": true, "expected_value": "00000 3029949 0", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-167", "text": "National ID: 0000067462361. Please verify the request.", "expected_cnic": true, "expected_value": "0000067462361", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-227", "text": "My phone number is 00000100002261.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-015", "text": "I am contacting the office about CNIC 00000 6833512 7.", "expected_cnic": true, "expected_value": "00000 6833512 7", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-065", "text": "I am contacting the office about CNIC 0000035525510.", "expected_cnic": true, "expected_value": "0000035525510", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-097", "text": "My phone number is 00000100000961.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-101", "text": "Please redact my CNIC 0000076245715 before sharing this complaint.", "expected_cnic": true, "expected_value": "0000076245715", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-025", "text": "Please check document number 00000-1000024-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-174", "text": "Customer support received the identifier 00000 6630401 2.", "expected_cnic": true, "expected_value": "00000 6630401 2", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-001", "text": "Please redact my CNIC 00000-6915839-9 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000-6915839-9", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-202", "text": "National ID: 00000-3286821-1. Please verify the request.", "expected_cnic": true, "expected_value": "00000-3286821-1", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-051", "text": "Please redact my CNIC 00000 7479896 8 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000 7479896 8", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-020", "text": "Please check document number 00000-1000019-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-149", "text": "The date of registration is 03001000148.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-040", "text": "Please check document number 00000-1000039-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-143", "text": "The internal tracking code is 00000-100142-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-237", "text": "My phone number is 00000100002361.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-030", "text": "Please check document number 00000-1000029-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-243", "text": "The internal tracking code is 00000-100242-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-069", "text": "Customer support received the identifier 00000 3067836 7.", "expected_cnic": true, "expected_value": "00000 3067836 7", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-152", "text": "My phone number is 00000100001511.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-100", "text": "Please check document number 00000-1000099-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-098", "text": "The student wrote CNIC number 0000057893852 on the form.", "expected_cnic": true, "expected_value": "0000057893852", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-093", "text": "The student wrote CNIC number 00000 6127716 0 on the form.", "expected_cnic": true, "expected_value": "00000 6127716 0", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-094", "text": "The date of registration is 03001000093.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-122", "text": "National ID: 0000057774645. Please verify the request.", "expected_cnic": true, "expected_value": "0000057774645", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-154", "text": "The date of registration is 03001000153.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-117", "text": "My phone number is 00000100001161.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-123", "text": "The student wrote CNIC number 00000 6960044 1 on the form.", "expected_cnic": true, "expected_value": "00000 6960044 1", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-244", "text": "Customer support received the identifier 00000-3008750-6.", "expected_cnic": true, "expected_value": "00000-3008750-6", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-003", "text": "The internal tracking code is 00000-100002-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-022", "text": "National ID: 00000-2593161-2. Please verify the request.", "expected_cnic": true, "expected_value": "00000-2593161-2", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-014", "text": "Customer support received the identifier 0000033644439.", "expected_cnic": true, "expected_value": "0000033644439", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-033", "text": "The internal tracking code is 00000-100032-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-121", "text": "Please redact my CNIC 00000-6130106-2 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000-6130106-2", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-085", "text": "Please check document number 00000-1000084-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-215", "text": "I am contacting the office about CNIC 0000075926133.", "expected_cnic": true, "expected_value": "0000075926133", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-196", "text": "The invoice reference is 000001000195 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-150", "text": "I am contacting the office about CNIC 00000 6805653 4.", "expected_cnic": true, "expected_value": "00000 6805653 4", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-167", "text": "My phone number is 00000100001661.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-018", "text": "The student wrote CNIC number 00000 8674270 1 on the form.", "expected_cnic": true, "expected_value": "00000 8674270 1", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-043", "text": "The student wrote CNIC number 00000-9666287-8 on the form.", "expected_cnic": true, "expected_value": "00000-9666287-8", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-091", "text": "Please redact my CNIC 00000-7202049-2 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000-7202049-2", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-208", "text": "The internal tracking code is 00000-100207-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-179", "text": "Customer support received the identifier 0000018837875.", "expected_cnic": true, "expected_value": "0000018837875", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-076", "text": "The invoice reference is 000001000075 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-195", "text": "Please check document number 00000-1000194-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-112", "text": "My phone number is 00000100001111.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-154", "text": "Customer support received the identifier 00000-4477372-6.", "expected_cnic": true, "expected_value": "00000-4477372-6", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-073", "text": "The internal tracking code is 00000-100072-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-133", "text": "The student wrote CNIC number 00000-6925394-7 on the form.", "expected_cnic": true, "expected_value": "00000-6925394-7", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-120", "text": "I am contacting the office about CNIC 00000 5528101 3.", "expected_cnic": true, "expected_value": "00000 5528101 3", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-118", "text": "The internal tracking code is 00000-100117-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-234", "text": "The date of registration is 03001000233.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-241", "text": "The invoice reference is 000001000240 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-134", "text": "Customer support received the identifier 0000068496832.", "expected_cnic": true, "expected_value": "0000068496832", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-168", "text": "The internal tracking code is 00000-100167-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-062", "text": "National ID: 0000094082312. Please verify the request.", "expected_cnic": true, "expected_value": "0000094082312", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-194", "text": "Customer support received the identifier 0000014017224.", "expected_cnic": true, "expected_value": "0000014017224", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-227", "text": "National ID: 0000025106848. Please verify the request.", "expected_cnic": true, "expected_value": "0000025106848", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-237", "text": "National ID: 00000 6785678 3. Please verify the request.", "expected_cnic": true, "expected_value": "00000 6785678 3", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-231", "text": "Please redact my CNIC 00000 3114213 7 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000 3114213 7", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-011", "text": "Please redact my CNIC 0000029431323 before sharing this complaint.", "expected_cnic": true, "expected_value": "0000029431323", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-220", "text": "Please check document number 00000-1000219-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-160", "text": "Please check document number 00000-1000159-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-241", "text": "Please redact my CNIC 00000-4198791-6 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000-4198791-6", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-199", "text": "The date of registration is 03001000198.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-141", "text": "Please redact my CNIC 00000 5979532 1 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000 5979532 1", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-202", "text": "My phone number is 00000100002011.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-066", "text": "Please redact my CNIC 00000 1641688 7 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000 1641688 7", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-247", "text": "National ID: 00000-5491794-1. Please verify the request.", "expected_cnic": true, "expected_value": "00000-5491794-1", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-183", "text": "The internal tracking code is 00000-100182-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-030", "text": "I am contacting the office about CNIC 00000 2608963 4.", "expected_cnic": true, "expected_value": "00000 2608963 4", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-233", "text": "The student wrote CNIC number 0000034294807 on the form.", "expected_cnic": true, "expected_value": "0000034294807", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-131", "text": "Please redact my CNIC 0000030517339 before sharing this complaint.", "expected_cnic": true, "expected_value": "0000030517339", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-171", "text": "The invoice reference is 000001000170 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-100", "text": "I am contacting the office about CNIC 00000-8178156-5.", "expected_cnic": true, "expected_value": "00000-8178156-5", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-024", "text": "Customer support received the identifier 00000 7986147 1.", "expected_cnic": true, "expected_value": "00000 7986147 1", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-197", "text": "My phone number is 00000100001961.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-158", "text": "The student wrote CNIC number 0000086216464 on the form.", "expected_cnic": true, "expected_value": "0000086216464", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-048", "text": "The student wrote CNIC number 00000 5910624 9 on the form.", "expected_cnic": true, "expected_value": "00000 5910624 9", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-136", "text": "Please redact my CNIC 00000-4281757-4 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000-4281757-4", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-122", "text": "My phone number is 00000100001211.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-233", "text": "The internal tracking code is 00000-100232-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-044", "text": "Customer support received the identifier 0000096746245.", "expected_cnic": true, "expected_value": "0000096746245", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-105", "text": "Please check document number 00000-1000104-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-177", "text": "My phone number is 00000100001761.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-102", "text": "National ID: 00000 2033270 9. Please verify the request.", "expected_cnic": true, "expected_value": "00000 2033270 9", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-044", "text": "The date of registration is 03001000043.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-045", "text": "I am contacting the office about CNIC 00000 1710425 4.", "expected_cnic": true, "expected_value": "00000 1710425 4", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-152", "text": "National ID: 0000059519269. Please verify the request.", "expected_cnic": true, "expected_value": "0000059519269", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-149", "text": "Customer support received the identifier 0000025731500.", "expected_cnic": true, "expected_value": "0000025731500", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-179", "text": "The date of registration is 03001000178.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-198", "text": "The internal tracking code is 00000-100197-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-078", "text": "The internal tracking code is 00000-100077-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-249", "text": "The date of registration is 03001000248.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-041", "text": "Please redact my CNIC 0000049915400 before sharing this complaint.", "expected_cnic": true, "expected_value": "0000049915400", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-214", "text": "The date of registration is 03001000213.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-172", "text": "National ID: 00000-4683604-6. Please verify the request.", "expected_cnic": true, "expected_value": "00000-4683604-6", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-096", "text": "Please redact my CNIC 00000 4740932 7 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000 4740932 7", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-105", "text": "I am contacting the office about CNIC 00000 4725864 6.", "expected_cnic": true, "expected_value": "00000 4725864 6", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-032", "text": "National ID: 0000010967141. Please verify the request.", "expected_cnic": true, "expected_value": "0000010967141", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-144", "text": "The date of registration is 03001000143.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-212", "text": "My phone number is 00000100002111.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-137", "text": "My phone number is 00000100001361.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-046", "text": "The invoice reference is 000001000045 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-161", "text": "The invoice reference is 000001000160 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-184", "text": "Customer support received the identifier 00000-8495914-9.", "expected_cnic": true, "expected_value": "00000-8495914-9", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-034", "text": "Customer support received the identifier 00000-4690459-9.", "expected_cnic": true, "expected_value": "00000-4690459-9", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-204", "text": "The date of registration is 03001000203.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-114", "text": "The date of registration is 03001000113.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-207", "text": "My phone number is 00000100002061.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-042", "text": "National ID: 00000 3710734 4. Please verify the request.", "expected_cnic": true, "expected_value": "00000 3710734 4", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-024", "text": "The date of registration is 03001000023.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-170", "text": "Please check document number 00000-1000169-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-155", "text": "I am contacting the office about CNIC 0000012692355.", "expected_cnic": true, "expected_value": "0000012692355", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-015", "text": "Please check document number 00000-1000014-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-103", "text": "The internal tracking code is 00000-100102-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-076", "text": "Please redact my CNIC 00000-4100605-6 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000-4100605-6", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-070", "text": "Please check document number 00000-1000069-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-005", "text": "Please check document number 00000-1000004-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-050", "text": "I am contacting the office about CNIC 0000094705160.", "expected_cnic": true, "expected_value": "0000094705160", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-055", "text": "I am contacting the office about CNIC 00000-6305961-9.", "expected_cnic": true, "expected_value": "00000-6305961-9", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-199", "text": "Customer support received the identifier 00000-8726363-2.", "expected_cnic": true, "expected_value": "00000-8726363-2", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-083", "text": "The student wrote CNIC number 0000020514009 on the form.", "expected_cnic": true, "expected_value": "0000020514009", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-107", "text": "National ID: 0000087143541. Please verify the request.", "expected_cnic": true, "expected_value": "0000087143541", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-126", "text": "The invoice reference is 000001000125 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-065", "text": "Please check document number 00000-1000064-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-185", "text": "Please check document number 00000-1000184-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-063", "text": "The student wrote CNIC number 00000 8815376 8 on the form.", "expected_cnic": true, "expected_value": "00000 8815376 8", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-178", "text": "The internal tracking code is 00000-100177-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-242", "text": "National ID: 0000074971820. Please verify the request.", "expected_cnic": true, "expected_value": "0000074971820", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-229", "text": "The date of registration is 03001000228.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-240", "text": "Please check document number 00000-1000239-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-049", "text": "Customer support received the identifier 00000-1847238-0.", "expected_cnic": true, "expected_value": "00000-1847238-0", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-073", "text": "The student wrote CNIC number 00000-1298289-9 on the form.", "expected_cnic": true, "expected_value": "00000-1298289-9", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-250", "text": "Please check document number 00000-1000249-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-160", "text": "I am contacting the office about CNIC 00000-6941844-5.", "expected_cnic": true, "expected_value": "00000-6941844-5", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-062", "text": "My phone number is 00000100000611.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-151", "text": "The invoice reference is 000001000150 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-089", "text": "Customer support received the identifier 0000049828392.", "expected_cnic": true, "expected_value": "0000049828392", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-224", "text": "The date of registration is 03001000223.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-045", "text": "Please check document number 00000-1000044-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-085", "text": "I am contacting the office about CNIC 00000-4682603-7.", "expected_cnic": true, "expected_value": "00000-4682603-7", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-112", "text": "National ID: 00000-8748850-0. Please verify the request.", "expected_cnic": true, "expected_value": "00000-8748850-0", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-181", "text": "The invoice reference is 000001000180 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-148", "text": "The student wrote CNIC number 00000-3240829-2 on the form.", "expected_cnic": true, "expected_value": "00000-3240829-2", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-094", "text": "Customer support received the identifier 00000-1845365-1.", "expected_cnic": true, "expected_value": "00000-1845365-1", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-211", "text": "The invoice reference is 000001000210 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-209", "text": "Customer support received the identifier 0000018123071.", "expected_cnic": true, "expected_value": "0000018123071", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-071", "text": "Please redact my CNIC 0000034785872 before sharing this complaint.", "expected_cnic": true, "expected_value": "0000034785872", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-101", "text": "The invoice reference is 000001000100 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-070", "text": "I am contacting the office about CNIC 00000-8245882-8.", "expected_cnic": true, "expected_value": "00000-8245882-8", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-209", "text": "The date of registration is 03001000208.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-091", "text": "The invoice reference is 000001000090 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-219", "text": "The date of registration is 03001000218.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-041", "text": "The invoice reference is 000001000040 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-150", "text": "Please check document number 00000-1000149-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-238", "text": "The student wrote CNIC number 00000-6677472-1 on the form.", "expected_cnic": true, "expected_value": "00000-6677472-1", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-173", "text": "The internal tracking code is 00000-100172-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-108", "text": "The internal tracking code is 00000-100107-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-108", "text": "The student wrote CNIC number 00000 7724041 8 on the form.", "expected_cnic": true, "expected_value": "00000 7724041 8", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-238", "text": "The internal tracking code is 00000-100237-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-169", "text": "The date of registration is 03001000168.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-191", "text": "Please redact my CNIC 0000064292093 before sharing this complaint.", "expected_cnic": true, "expected_value": "0000064292093", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-058", "text": "The internal tracking code is 00000-100057-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-143", "text": "The student wrote CNIC number 0000057149890 on the form.", "expected_cnic": true, "expected_value": "0000057149890", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-180", "text": "I am contacting the office about CNIC 00000 6592538 6.", "expected_cnic": true, "expected_value": "00000 6592538 6", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-138", "text": "The student wrote CNIC number 00000 7145594 1 on the form.", "expected_cnic": true, "expected_value": "00000 7145594 1", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-174", "text": "The date of registration is 03001000173.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-145", "text": "Please check document number 00000-1000144-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-020", "text": "I am contacting the office about CNIC 0000047585898.", "expected_cnic": true, "expected_value": "0000047585898", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-232", "text": "National ID: 00000-3303317-4. Please verify the request.", "expected_cnic": true, "expected_value": "00000-3303317-4", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-132", "text": "National ID: 00000 6798481 6. Please verify the request.", "expected_cnic": true, "expected_value": "00000 6798481 6", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-027", "text": "My phone number is 00000100000261.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-104", "text": "Customer support received the identifier 0000033386408.", "expected_cnic": true, "expected_value": "0000033386408", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-006", "text": "The invoice reference is 000001000005 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-037", "text": "National ID: 00000-2001407-5. Please verify the request.", "expected_cnic": true, "expected_value": "00000-2001407-5", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-192", "text": "National ID: 00000 3010320 0. Please verify the request.", "expected_cnic": true, "expected_value": "00000 3010320 0", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-040", "text": "I am contacting the office about CNIC 00000-9057567-0.", "expected_cnic": true, "expected_value": "00000-9057567-0", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-080", "text": "Please check document number 00000-1000079-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-180", "text": "Please check document number 00000-1000179-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-103", "text": "The student wrote CNIC number 00000-4753701-8 on the form.", "expected_cnic": true, "expected_value": "00000-4753701-8", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-023", "text": "The student wrote CNIC number 0000083272999 on the form.", "expected_cnic": true, "expected_value": "0000083272999", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-229", "text": "Customer support received the identifier 00000-4369749-8.", "expected_cnic": true, "expected_value": "00000-4369749-8", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-057", "text": "National ID: 00000 9135586 4. Please verify the request.", "expected_cnic": true, "expected_value": "00000 9135586 4", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-119", "text": "The date of registration is 03001000118.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-114", "text": "Customer support received the identifier 00000 6237668 2.", "expected_cnic": true, "expected_value": "00000 6237668 2", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-148", "text": "The internal tracking code is 00000-100147-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-218", "text": "The student wrote CNIC number 0000097419002 on the form.", "expected_cnic": true, "expected_value": "0000097419002", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-240", "text": "I am contacting the office about CNIC 00000 4778640 9.", "expected_cnic": true, "expected_value": "00000 4778640 9", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-016", "text": "The invoice reference is 000001000015 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-201", "text": "Please redact my CNIC 00000 7315836 5 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000 7315836 5", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-215", "text": "Please check document number 00000-1000214-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-008", "text": "The internal tracking code is 00000-100007-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-115", "text": "I am contacting the office about CNIC 00000-6664733-4.", "expected_cnic": true, "expected_value": "00000-6664733-4", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-197", "text": "National ID: 0000054145181. Please verify the request.", "expected_cnic": true, "expected_value": "0000054145181", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-142", "text": "My phone number is 00000100001411.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-054", "text": "Customer support received the identifier 00000 6693648 3.", "expected_cnic": true, "expected_value": "00000 6693648 3", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-052", "text": "My phone number is 00000100000511.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-222", "text": "National ID: 00000 3317706 7. Please verify the request.", "expected_cnic": true, "expected_value": "00000 3317706 7", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-203", "text": "The student wrote CNIC number 0000040873159 on the form.", "expected_cnic": true, "expected_value": "0000040873159", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-139", "text": "Customer support received the identifier 00000-9269389-7.", "expected_cnic": true, "expected_value": "00000-9269389-7", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-047", "text": "My phone number is 00000100000461.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-049", "text": "The date of registration is 03001000048.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-022", "text": "My phone number is 00000100000211.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-231", "text": "The invoice reference is 000001000230 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-006", "text": "Please redact my CNIC 00000 3209056 0 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000 3209056 0", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-128", "text": "The student wrote CNIC number 0000075107553 on the form.", "expected_cnic": true, "expected_value": "0000075107553", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-002", "text": "My phone number is 00000100000011.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-210", "text": "I am contacting the office about CNIC 00000 5155371 5.", "expected_cnic": true, "expected_value": "00000 5155371 5", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-138", "text": "The internal tracking code is 00000-100137-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-124", "text": "Customer support received the identifier 00000-3225347-9.", "expected_cnic": true, "expected_value": "00000-3225347-9", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-028", "text": "The student wrote CNIC number 00000-4489516-0 on the form.", "expected_cnic": true, "expected_value": "00000-4489516-0", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-127", "text": "National ID: 00000-8569273-5. Please verify the request.", "expected_cnic": true, "expected_value": "00000-8569273-5", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-208", "text": "The student wrote CNIC number 00000-3663032-2 on the form.", "expected_cnic": true, "expected_value": "00000-3663032-2", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-182", "text": "National ID: 0000056549509. Please verify the request.", "expected_cnic": true, "expected_value": "0000056549509", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-061", "text": "The invoice reference is 000001000060 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-140", "text": "I am contacting the office about CNIC 0000012814404.", "expected_cnic": true, "expected_value": "0000012814404", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-096", "text": "The invoice reference is 000001000095 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-117", "text": "National ID: 00000 5589553 9. Please verify the request.", "expected_cnic": true, "expected_value": "00000 5589553 9", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-201", "text": "The invoice reference is 000001000200 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-110", "text": "Please check document number 00000-1000109-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-038", "text": "The internal tracking code is 00000-100037-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-083", "text": "The internal tracking code is 00000-100082-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-191", "text": "The invoice reference is 000001000190 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-213", "text": "The internal tracking code is 00000-100212-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-137", "text": "National ID: 0000091009631. Please verify the request.", "expected_cnic": true, "expected_value": "0000091009631", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-079", "text": "The date of registration is 03001000078.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-156", "text": "The invoice reference is 000001000155 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-067", "text": "National ID: 00000-5479118-8. Please verify the request.", "expected_cnic": true, "expected_value": "00000-5479118-8", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-087", "text": "National ID: 00000 2077489 1. Please verify the request.", "expected_cnic": true, "expected_value": "00000 2077489 1", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-054", "text": "The date of registration is 03001000053.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-123", "text": "The internal tracking code is 00000-100122-1.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-012", "text": "National ID: 00000 8566304 0. Please verify the request.", "expected_cnic": true, "expected_value": "00000 8566304 0", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-140", "text": "Please check document number 00000-1000139-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-082", "text": "National ID: 00000-9915225-7. Please verify the request.", "expected_cnic": true, "expected_value": "00000-9915225-7", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-250", "text": "I am contacting the office about CNIC 00000-1655169-9.", "expected_cnic": true, "expected_value": "00000-1655169-9", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-019", "text": "The date of registration is 03001000018.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-200", "text": "I am contacting the office about CNIC 0000086008352.", "expected_cnic": true, "expected_value": "0000086008352", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-245", "text": "Please check document number 00000-1000244-X.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-207", "text": "National ID: 00000 6151771 2. Please verify the request.", "expected_cnic": true, "expected_value": "00000 6151771 2", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-126", "text": "Please redact my CNIC 00000 4023794 4 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000 4023794 4", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-088", "text": "The student wrote CNIC number 00000-4421825-7 on the form.", "expected_cnic": true, "expected_value": "00000-4421825-7", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-176", "text": "The invoice reference is 000001000175 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-142", "text": "National ID: 00000-6587874-8. Please verify the request.", "expected_cnic": true, "expected_value": "00000-6587874-8", "origin": "locally_generated_synthetic"}
+{"id": "PK-P-151", "text": "Please redact my CNIC 00000-2724656-4 before sharing this complaint.", "expected_cnic": true, "expected_value": "00000-2724656-4", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-051", "text": "The invoice reference is 000001000050 and should remain unchanged.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-092", "text": "My phone number is 00000100000911.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-132", "text": "My phone number is 00000100001311.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
+{"id": "PK-N-082", "text": "My phone number is 00000100000811.", "expected_cnic": false, "expected_value": "", "origin": "locally_generated_synthetic"}
