@@ -73,6 +73,13 @@ node scripts/evaluate_v2.js datasets/prepared/pakistan_test.jsonl
 
 Baseline evaluation requires results/detector_v1_baseline.js. Use Tee-Object to save terminal output in results/.
 
+
+## Download Project Files
+
+The complete project dataset and supporting files are available here:
+
+[Download Project Files from Google Drive](https://drive.google.com/file/d/1tbfgg9T79A7ih41jO68VMbMQBb26zZS5/view?usp=sharing)
+
 ## Reported final results
 The following results are from the developer's supplied terminal logs for v2.0; they have not been independently reproduced in this README preparation. Evaluation uses strict entity-level span matching.
 
